@@ -28,7 +28,14 @@ function updateHTML(configData) {
   document.querySelector("#pfRole").innerHTML = configData.Experience.Role;
   document.querySelector("#pfEmploymentText").innerHTML = configData.Experience.EmploymentText;
 
-  document.querySelector("#pfAltName").innerHTML = configData.Experience.AlternativeName;
+  const altLink = configData.Experience.AlternativeLink;
+  document.querySelector("#expAlt>h2").innerHTML = configData.Experience.AlternativeTitle;
+  document.querySelector("#pfAltName").innerHTML = altLink
+    ? '<a href="'.concat(altLink, '" target="_blank" rel="noopener noreferrer">', configData.Experience.AlternativeName, '</a>')
+    : configData.Experience.AlternativeName;
+  document.querySelector("#pfAltText").innerHTML = configData.Experience.AlternativeText || "";
+  document.querySelector("#pfAltSkills").innerHTML = (configData.Experience.AlternativeSkills || [])
+    .map(skill => "<li>".concat(skill, "</li>")).join("");
   document.querySelector("#pfAltIssuer").innerHTML = configData.Experience.AlternativeIssuer || "";
 
   document.querySelector("#expSkills>h2").innerHTML = "Skills";

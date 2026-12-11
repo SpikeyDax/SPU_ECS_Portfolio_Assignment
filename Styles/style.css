@@ -427,3 +427,94 @@ button[id^="openProject"] {
 #pfAltIssuer {
     font-size: 1.3rem;
 }
+
+/* Captions and section headings */
+.img-caption {
+    font-size: 1.4rem;
+    color: #444;
+    margin-top: 0.8rem;
+    text-align: center;
+    max-width: 40rem;
+    align-self: center;
+}
+.section-heading {
+    color: #7A1F35;
+    font-size: 2.4rem;
+    margin: 2.4rem 2rem 0 2rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid #E9D2D8;
+}
+#pfAltText {
+    margin: 1rem 0.5rem;
+}
+#pfAltName a {
+    color: #3D0814;
+}
+
+.project-image {
+    width: 32rem;
+    flex-shrink: 0;
+}
+#pfSeniorImg {
+    width: 100%;
+}
+.img-caption {
+    max-width: 100%;
+}
+
+/* Phones: turn the side menu into a top bar so labels are not cut off */
+@media (max-width: 700px) {
+    #menu {
+        position: sticky;
+        width: 100%;
+        bottom: auto;
+        flex-direction: row;
+        align-items: center;
+        padding: 6px 10px;
+        z-index: 10;
+    }
+    #menu > div:first-child {
+        display: flex;
+        align-items: center;
+        flex: 1;
+        min-width: 0;
+    }
+    .self-photo {
+        width: 3.6rem;
+        height: 3.6rem;
+        margin: 0 6px 0 0;
+        border-width: 2px;
+        flex-shrink: 0;
+    }
+    .menu-list {
+        display: flex;
+        flex: 1;
+        justify-content: space-around;
+        padding-top: 0;
+    }
+    .menu-list li {
+        padding: 8px 6px;
+    }
+    .menu-list a {
+        font-size: 1.5rem;
+    }
+    .icons {
+        margin: 0 0 0 6px;
+        gap: 8px;
+    }
+    .icons img {
+        width: 2.2rem;
+    }
+    .main-section {
+        margin-left: 0;
+        height: auto;
+    }
+    .project, .section-heading {
+        margin-left: 0.5rem;
+        margin-right: 0.5rem;
+    }
+    .project-image {
+        margin: 1rem 0;
+        width: auto;
+    }
+}

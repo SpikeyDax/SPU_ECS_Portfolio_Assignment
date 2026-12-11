@@ -1,10 +1,10 @@
 {
   "About": {
     "Name": "Dat Thai",
-    "Currently": "Electrical Engineering Student<br>Seattle Pacific University",
+    "Currently": "Electrical Engineering Student · Power &amp; Energy Systems<br>Seattle Pacific University · Expected Graduation June 2027",
     "Headshot": "student-portrait.png",
     "Thumbnail": "logo.svg",
-    "AboutText": "I'm a senior Electrical Engineering student at Seattle Pacific University, focusing on power and energy systems. I enjoy designing, building, and testing circuits, from power regulation and protection to PCB layout.",
+    "AboutText": "I'm a senior Electrical Engineering student at Seattle Pacific University on the power and energy systems track, expecting to graduate in June 2027. I enjoy designing, building, and testing circuits, from power regulation and protection to PCB layout in Altium Designer.<br><br>For my Senior Design capstone, I'm the power and electrical lead on a team building a hydro-powered camping cooler for off-grid campers in the Pacific Northwest. In Junior Design, I led the power management subsystem for an autonomous warehouse robot, and I earned the MathWorks Certified MATLAB Associate credential as my internship alternative.<br><br>Before engineering, I tutored math and physics at Cascadia College and worked as an AV technician and building manager at the University of Washington Bothell. I now work in facilities maintenance at SPU, repairing campus lighting and building electrical equipment.<br><br><a href=\"projects.html\">See my projects &rarr;</a>",
     "HeadshotCredit": ""
   },
   "Contact": {
@@ -19,13 +19,13 @@
     "School": "Seattle Pacific University",
     "Major": "Electrical Engineering",
     "Graduation": "Expected June 2027",
-    "EducationText": "B.S. in Electrical Engineering, power and energy systems track. Transferred from Cascadia College (A.S. in Computer Engineering) with the SPU Transfer Merit Scholarship. Relevant coursework: Electronics I, PCB Design, Microcontroller System Design, Circuits (active filters, Bode analysis), Computer Architecture (MIPS), Electromagnetism, and Junior and Senior Design.",
+    "EducationText": "B.S. in Electrical Engineering, power and energy systems track. Transferred from Cascadia College (A.S. in Computer Engineering) with the SPU Transfer Merit Scholarship. Relevant coursework: Electronics, PCB Design, Microcontroller System Design, Circuits (active filters, Bode analysis), Computer Architecture (MIPS), Electromagnetism, and Junior and Senior Design.",
     "Employment": "Seattle Pacific University — Facilities",
     "Role": "Student Worker",
     "EmploymentText": "Previously Building Manager and AV Technician at the University of Washington Bothell, and Mathematics Tutor at Cascadia College.",
     "AlternativeTitle": "Internship Alternative: Professional Certification",
     "AlternativeName": "MathWorks Certified MATLAB Associate",
-    "AlternativeText": "Earned in place of an internship. This proctored MathWorks exam tests core MATLAB skills, which I now use for circuit analysis and lab data processing in my Electrical Engineering coursework.",
+    "AlternativeText": "In place of an internship, I earned the MathWorks Certified MATLAB Associate credential, a proctored exam that tests core MATLAB skills. I prepared with MATLAB Onramp and MATLAB Fundamentals, and I now use MATLAB for circuit analysis and lab data processing in my Electrical Engineering coursework.",
     "Skills": [
       "Altium Designer",
       "PCB Layout & DFM",
@@ -39,27 +39,25 @@
     ],
     "SkillsText": "Comfortable taking a circuit from simulation to schematic, layout, and bench testing.",
     "Resume": "Dat-Thai-Resume.pdf",
-    "AlternativeIssuer": "Issued by MathWorks · Earned November 2026",
+    "AlternativeIssuer": "Issued by MathWorks · Passed October 31, 2026 (score: 47/50)",
     "AlternativeSkills": [
       "Arrays &amp; Matrices",
       "Data Import &amp; Visualization",
       "Scripts &amp; Functions",
       "Logical Indexing",
       "Control Flow"
-    ]
+    ],
+    "AlternativeLink": "https://www.credly.com/users/dat-thai.1065e199"
   },
   "Project1": {
     "Title": "Peak Detector Circuit",
     "Desc": "<strong>Individual project.</strong> Designed and built a peak detector circuit using op-amps, a diode, and a capacitor to detect the peak voltage of an input signal.<br><br>The circuit uses an LM339 comparator to compare the peak detector output against a reference voltage, triggering an LED indicator when the signal exceeds the threshold. Tested and debugged at frequencies ranging from 10kHz to 25kHz.",
     "GitHubRepo": "",
     "MainImage": "P1Main.png",
-    "DetailImages": [
-      "P1Detail1.png",
-      "P1Detail2.png",
-      "P1Detail3.png"
-    ],
+    "DetailImages": [],
     "ImageCredit": "Photo by Dat Thai",
-    "ImageAlt": "Breadboarded peak detector circuit with op-amps and an LM339 comparator"
+    "ImageAlt": "Breadboarded peak detector circuit with op-amps and an LM339 comparator",
+    "Caption": "The full peak detector on a breadboard: the op-amp stages and the LM339 comparator chip, with the red indicator LED at the bottom."
   },
   "Project2": {
     "Title": "Wall-E Warehouse Robot — Power Management Subsystem",
@@ -68,16 +66,18 @@
     "MainImage": "Image 4.jpg",
     "DetailImages": [],
     "ImageCredit": "Photo by Dat Thai",
-    "ImageAlt": "Wall-E robot power wiring with relay module and breadboard"
+    "ImageAlt": "Wall-E robot power wiring with relay module and breadboard",
+    "Caption": "Inside the robot's enclosure: the two-channel relay module and breadboard that switch motor power, wired beside a drive motor."
   },
   "Project3": {
     "Title": "Dual Adjustable Power Supply PCB",
     "Desc": "<strong>Individual project.</strong> Designed a two-channel adjustable power supply on a 100 × 100 mm board, from schematic capture through PCB layout in Altium Designer.<br><br>In PCB Design II, I revised the layout to resolve design-for-manufacturing issues flagged by a PCB fab house.",
     "GitHubRepo": "",
-    "MainImage": "Image.png",
+    "MainImage": "P3Main.jpg",
     "DetailImages": [],
     "ImageCredit": "Photo by Dat Thai",
-    "ImageAlt": "Dual adjustable power supply PCB under test with a multimeter"
+    "ImageAlt": "Dual adjustable power supply PCB under test with a multimeter",
+    "Caption": "The assembled power supply PCB (center), fed by a transformer board (right), while a Fluke multimeter checks the output."
   },
   "Project4": {
     "Title": "Raspberry Pi Pico Embedded Projects",
@@ -86,6 +86,15 @@
     "MainImage": "Image 5.jpg",
     "DetailImages": [],
     "ImageCredit": "Photo by Dat Thai",
-    "ImageAlt": "Raspberry Pi Pico on an expansion board for the MicroPython projects"
+    "ImageAlt": "Raspberry Pi Pico on an expansion board for the MicroPython projects",
+    "Caption": "A Raspberry Pi Pico W on the expansion board used for the MicroPython projects, with I2C and motor-driver modules connected."
+  },
+  "SeniorDesign": {
+    "Title": "Hydro-Powered Camping Cooler",
+    "Desc": "<strong>Team project (Senior Design, 2026–2027). My role: power and electrical lead.</strong> Our team is designing a portable cooler for off-grid campers in the Pacific Northwest that runs on electricity from a small turbine placed in a nearby stream or creek. We first proposed a solar-powered cooler, then switched to hydropower after faculty feedback pushed us toward a more novel design that fits the region's rivers and creeks.<br><br>As power and electrical lead, I'm responsible for the electrical side of the system: the turbine generator's output, the battery, and the power conversion that runs the cooler.<br><br><em>Status: in progress. Senior Design runs through spring 2027; I'll add build photos and test results as the project develops.</em>",
+    "MainImage": "senior-design-concept.svg",
+    "Caption": "Concept sketch of the system: a stream turbine and generator (left) send power through a cable to the cooler (right).",
+    "ImageCredit": "Concept illustration created with Claude (AI) for this portfolio",
+    "ImageAlt": "Illustration of a stream turbine powering a camping cooler"
   }
 }

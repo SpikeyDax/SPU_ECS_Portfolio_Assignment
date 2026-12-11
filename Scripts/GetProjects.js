@@ -19,11 +19,24 @@ function updateHTML(configData) {
   document.querySelector("#pfLinkedIn").href = configData.Contact.LinkedIn;
   document.querySelector("#pfGitHub").href = configData.Contact.GitHub;
   
+  const sd = configData.SeniorDesign;
+  if (sd && sd.Title) {
+    document.querySelector("#pfSeniorImg").src = "Content/".concat(sd.MainImage);
+    document.querySelector("#pfSeniorImg").alt = sd.ImageAlt || sd.Title;
+    document.querySelector("#pfSeniorCaption").innerHTML = sd.Caption || "";
+    document.querySelector("#pfSeniorCredit").innerHTML = sd.ImageCredit || "";
+    document.querySelector("#pfSeniorTitle").innerHTML = sd.Title;
+    document.querySelector("#pfSeniorDesc").innerHTML = sd.Desc;
+  } else {
+    document.querySelector("#seniorDesign").style.display = "none";
+  }
+
   projectTitle = configData.Project1.Title;
   if (projectTitle) {
     document.querySelector("#pfProject1Img").src = "Content/".concat(configData.Project1.MainImage);
     document.querySelector("#pfProject1Img").alt = configData.Project1.ImageAlt || projectTitle;
     document.querySelector("#pfProject1Credit").innerHTML = configData.Project1.ImageCredit || "";
+    document.querySelector("#pfProject1Caption").innerHTML = configData.Project1.Caption || "";
     document.querySelector("#pfProject1Title").innerHTML = projectTitle;
     document.querySelector("#pfProject1Desc").innerHTML = configData.Project1.Desc;
     document.querySelector("#pfProject1Repo").href = configData.Project1.GitHubRepo;
@@ -42,6 +55,7 @@ function updateHTML(configData) {
     document.querySelector("#pfProject2Img").src = "Content/".concat(configData.Project2.MainImage);
     document.querySelector("#pfProject2Img").alt = configData.Project2.ImageAlt || projectTitle;
     document.querySelector("#pfProject2Credit").innerHTML = configData.Project2.ImageCredit || "";
+    document.querySelector("#pfProject2Caption").innerHTML = configData.Project2.Caption || "";
     document.querySelector("#pfProject2Title").innerHTML = projectTitle;
     document.querySelector("#pfProject2Desc").innerHTML = configData.Project2.Desc;
     document.querySelector("#pfProject2Repo").href = configData.Project2.GitHubRepo;
@@ -60,6 +74,7 @@ function updateHTML(configData) {
     document.querySelector("#pfProject3Img").src = "Content/".concat(configData.Project3.MainImage);
     document.querySelector("#pfProject3Img").alt = configData.Project3.ImageAlt || projectTitle;
     document.querySelector("#pfProject3Credit").innerHTML = configData.Project3.ImageCredit || "";
+    document.querySelector("#pfProject3Caption").innerHTML = configData.Project3.Caption || "";
     document.querySelector("#pfProject3Title").innerHTML = projectTitle;
     document.querySelector("#pfProject3Desc").innerHTML = configData.Project3.Desc;
     document.querySelector("#pfProject3Repo").href = configData.Project3.GitHubRepo;
@@ -78,6 +93,7 @@ function updateHTML(configData) {
     document.querySelector("#pfProject4Img").src = "Content/".concat(configData.Project4.MainImage);
     document.querySelector("#pfProject4Img").alt = configData.Project4.ImageAlt || projectTitle;
     document.querySelector("#pfProject4Credit").innerHTML = configData.Project4.ImageCredit || "";
+    document.querySelector("#pfProject4Caption").innerHTML = configData.Project4.Caption || "";
     document.querySelector("#pfProject4Title").innerHTML = projectTitle;
     document.querySelector("#pfProject4Desc").innerHTML = configData.Project4.Desc;
     document.querySelector("#pfProject4Repo").href = configData.Project4.GitHubRepo;
